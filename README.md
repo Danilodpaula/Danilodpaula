@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Danilo%20De%20Paula&fontColor=ffffff&fontSize=46&animation=fadeIn&fontAlignY=36&desc=AI%20agents%20%E2%80%A2%20LLM%20pipelines%20%E2%80%A2%20Automation&descAlignY=58&descSize=18" alt="Danilo De Paula — AI agents, LLM pipelines, automation" />
+  <img src="header.svg" width="100%" alt="danilo.md — pixel art sunset landscape. Danilo De Paula: AI agents, LLM pipelines and automation." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=620&lines=I+build+autonomous+AI+pipelines;Research+%E2%86%92+script+%E2%86%92+voice+%E2%86%92+video+%E2%86%92+publish;Generator+%C3%97+evaluator+agent+loops;From+first+commit+to+production" alt="I build autonomous AI pipelines. Generator × evaluator agent loops. From first commit to production." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FA510E&center=true&vCenter=true&width=620&lines=I+build+autonomous+AI+pipelines;Research+%E2%86%92+script+%E2%86%92+voice+%E2%86%92+video+%E2%86%92+publish;Generator+%C3%97+evaluator+agent+loops;From+first+commit+to+production" alt="I build autonomous AI pipelines. Generator × evaluator agent loops. From first commit to production." />
 </p>
 
 <p align="center">
   <a href="https://x.com/Chikawaifu"><img src="https://img.shields.io/badge/X-@Chikawaifu-000000?style=flat&logo=x&logoColor=white" alt="X @Chikawaifu" /></a>
-  <img src="https://img.shields.io/badge/based%20in-Manaus%2C%20Brazil-2c5364?style=flat" alt="Based in Manaus, Brazil" />
-  <img src="https://img.shields.io/badge/focus-AI%20agents%20%26%20automation-4FC3F7?style=flat" alt="Focus: AI agents and automation" />
+  <img src="https://img.shields.io/badge/based%20in-Manaus%2C%20Brazil-a74b2c?style=flat" alt="Based in Manaus, Brazil" />
+  <img src="https://img.shields.io/badge/focus-AI%20agents%20%26%20automation-fa510e?style=flat" alt="Focus: AI agents and automation" />
 </p>
 
 ---
@@ -40,6 +40,3 @@
   <img src="https://skillicons.dev/icons?i=python,ts,nodejs,cs,dotnet,react,nextjs,postgres,redis,docker,linux,githubactions&perline=12" alt="Python, TypeScript, Node.js, C#, .NET, React, Next.js, PostgreSQL, Redis, Docker, Linux, GitHub Actions" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
-</p>
