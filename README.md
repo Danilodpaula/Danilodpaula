@@ -31,6 +31,7 @@
 | 🏪 | **[VitrineFlow](https://github.com/Danilodpaula/vitrineflow)** | Finds local businesses with a weak web presence, scores the opportunity and generates private website previews, with human approval before any outreach. | ASP.NET Core · React · TypeScript · n8n · PostgreSQL |
 | 🧷 | **[Danfig](https://github.com/Danilodpaula/rafafig-bot)** | Self-hosted WhatsApp bot that turns photos, videos and X links into stickers. Runs in production on Oracle Cloud behind Cloudflare Tunnel. | Node.js · TypeScript · SQLite queue · FFmpeg · Sharp · Docker |
 | 🔁 | **[Ciclo Avaliado](https://github.com/Danilodpaula/ciclo-avaliado-demo)** | Minimal generator × evaluator agent loop with an explicit state graph and stop rules for attempts, budget and lack of progress. | Python (stdlib only) |
+| 🎵 | **[Showdown Music](https://github.com/Danilodpaula/showdown-music)** · [live](https://showdown-music.dsdp-eng22.workers.dev) | Paste a Pokémon Showdown battle or replay link and hear its background music. Reimplements the official client rule and checks public replays for tournament, Ludicolo and Dogars exceptions. | JavaScript · Python CLI · Cloudflare Workers |
 | 🔤 | **[Dermo](https://github.com/Danilodpaula/Dermo)** | Portuguese Wordle-style word game with an original hand-drawn UI, easy and hard modes, and a curated 8.5k-word dictionary generated from a corpus. | React · TypeScript · Vite · Styled Components |
 
 ---
