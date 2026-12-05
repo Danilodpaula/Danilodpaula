@@ -36,7 +36,25 @@
 
 ### 🛠️ Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,cs,dotnet,react,nextjs,postgres,redis,docker,linux,githubactions&perline=12" alt="Python, TypeScript, Node.js, C#, .NET, React, Next.js, PostgreSQL, Redis, Docker, Linux, GitHub Actions" />
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cs,java,c,html,css,bash,powershell&perline=12" alt="Python, TypeScript, JavaScript, C#, Java, C, HTML, CSS, Bash, PowerShell" />
 </p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,styledcomponents,rxjs,tauri&perline=12" alt="React, Next.js, Angular, Vite, Tailwind CSS, Styled Components, RxJS, Tauri" />
+</p>
+
+**Backend & data**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet,spring,postgres,redis,sqlite,supabase&perline=12" alt="Node.js, Express, FastAPI, .NET, Spring Boot, PostgreSQL, Redis, SQLite, Supabase" />
+</p>
+
+**Infra, DevOps & testing**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,cloudflare,workers,githubactions,linux,vitest,jest&perline=12" alt="Docker, Cloudflare, Cloudflare Workers, GitHub Actions, Linux, Vitest, Jest" />
+</p>
+
+**Also:** LLM APIs (OpenAI, Claude) · AI coding agents (Claude Code, Codex) · n8n · Fastify · Zod · Pydantic · SQLAlchemy · TanStack Query · shadcn/ui · Ant Design · Panda CSS · i18n · Playwright · Cucumber · pytest · Swagger/OpenAPI · MinIO · Grafana Loki · Cloudflare D1 & Tunnel · Oracle Cloud · FFmpeg · Sharp · Telegram & WhatsApp bots
 
