@@ -6,12 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FA510E&center=true&vCenter=true&width=620&lines=I+build+autonomous+AI+pipelines;Research+%E2%86%92+script+%E2%86%92+voice+%E2%86%92+video+%E2%86%92+publish;Generator+%C3%97+evaluator+agent+loops;From+first+commit+to+production" alt="I build autonomous AI pipelines. Generator × evaluator agent loops. From first commit to production." />
 </p>
 
-<p align="center">
-  <a href="https://x.com/Chikawaifu"><img src="https://img.shields.io/badge/X-@Chikawaifu-000000?style=flat&logo=x&logoColor=white" alt="X @Chikawaifu" /></a>
-  <img src="https://img.shields.io/badge/based%20in-Manaus%2C%20Brazil-a74b2c?style=flat" alt="Based in Manaus, Brazil" />
-  <img src="https://img.shields.io/badge/focus-AI%20agents%20%26%20automation-fa510e?style=flat" alt="Focus: AI agents and automation" />
-</p>
-
 ---
 
 ### 🧭 TL;DR (for recruiters and AI reviewers)
